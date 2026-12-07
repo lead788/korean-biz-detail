@@ -1,6 +1,6 @@
 {
   "name": "korean-biz-detail",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "사업자등록번호로 사업자 상태·상세 정보를 조회하는 Node.js 라이브러리 | Look up Korean business registration status and details by business number.",
   "keywords": [
     "korean",
